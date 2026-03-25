@@ -81,11 +81,15 @@ export default function App() {
       )}>
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <div className="w-10 h-10 gold-gradient rounded-full flex items-center justify-center text-white font-serif text-xl font-bold">V</div>
-            <span className={cn(
-              "font-serif text-2xl font-bold tracking-tight",
-              isScrolled ? "text-slate-900" : "text-white"
-            )}>VINHOMES <span className="text-gold-500">CẦN GIỜ</span></span>
+            <img 
+              src="https://vinhomecangio-hcm.com/wp-content/uploads/2025/04/logo-vinhomes-can-gio.png" 
+              alt="Vinhomes Cần Giờ Logo" 
+              className={cn(
+                "h-12 w-auto object-contain transition-all duration-500",
+                !isScrolled && "brightness-0 invert"
+              )}
+              referrerPolicy="no-referrer"
+            />
           </div>
 
           {/* Desktop Nav */}
@@ -435,8 +439,12 @@ export default function App() {
           <div className="grid md:grid-cols-4 gap-12 mb-16">
             <div className="col-span-1 md:col-span-2">
               <div className="flex items-center gap-2 mb-6">
-                <div className="w-10 h-10 gold-gradient rounded-full flex items-center justify-center text-white font-serif text-xl font-bold">V</div>
-                <span className="font-serif text-2xl font-bold tracking-tight">VINHOMES <span className="text-gold-500">CẦN GIỜ</span></span>
+                <img 
+                  src="https://vinhomecangio-hcm.com/wp-content/uploads/2025/04/logo-vinhomes-can-gio.png" 
+                  alt="Vinhomes Cần Giờ Logo" 
+                  className="h-16 w-auto object-contain brightness-0 invert"
+                  referrerPolicy="no-referrer"
+                />
               </div>
               <p className="text-slate-400 font-light max-w-md leading-relaxed mb-8">
                 Dự án khu đô thị du lịch lấn biển hiện đại bậc nhất Việt Nam. Kiến tạo không gian sống nghỉ dưỡng thượng lưu và tiềm năng đầu tư vô hạn.
